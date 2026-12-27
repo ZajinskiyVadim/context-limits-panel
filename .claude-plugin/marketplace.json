@@ -1,0 +1,6 @@
+{
+  "name": "context-limits-panel",
+  "owner": { "name": "ZajinskiyVadim" },
+  "description": "A side panel for Claude Code: context, limits, agents, skills, cost and cache",
+  "plugins": [{ "name": "context-limits-panel", "source": "./" }]
+}

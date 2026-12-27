@@ -1,0 +1,21 @@
+{
+  "name": "context-limits-panel",
+  "displayName": "Context & Limits Panel",
+  "version": "0.3.1",
+  "description": "A side panel for Claude Code: context and what fills it, plan limits with their pace, running agents (Workflow agents too), skills, cost and cache. English, Russian, Chinese.",
+  "author": { "name": "ZajinskiyVadim", "url": "https://github.com/ZajinskiyVadim" },
+  "homepage": "https://github.com/ZajinskiyVadim/context-limits-panel",
+  "repository": "https://github.com/ZajinskiyVadim/context-limits-panel",
+  "license": "MIT",
+  "keywords": ["panel", "context", "usage", "limits", "agents", "vscode"],
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "language": {
+      "type": "string",
+      "title": "Language / Язык / 语言",
+      "description": "auto follows Claude Code's language setting, then the system's",
+      "options": ["auto", "en", "ru", "zh"],
+      "default": "auto"
+    }
+  }
+}
