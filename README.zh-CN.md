@@ -2,13 +2,11 @@
 
 [English](README.md) · [Русский](README.ru.md) · **简体中文**
 
-![VS Code](https://img.shields.io/badge/VS%20Code-Claude%20Code%20extension-007ACC) ![Claude Desktop](https://img.shields.io/badge/Claude%20Desktop-supported-D97757) ![License: MIT](https://img.shields.io/badge/license-MIT-green)
-
 **上下文、限额、代理、技能和费用，集中在一个侧边面板中。** 一眼就能看到：上下文用了多少、限额还能撑多久、代理在做什么、这次对话花了多少钱。
 
 它是一个 mod，也就是直接在 Claude Code 界面中绘制内容的插件。
 
-| 环境 | |
+| 环境 | 状态 |
 | --- | --- |
 | **VS Code**（通过 Claude Code 扩展） | ✅ 可用 |
 | **Claude Desktop**（Claude Code 会话中） | ✅ 可用 |

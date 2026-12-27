@@ -2,13 +2,11 @@
 
 **English** · [Русский](README.ru.md) · [简体中文](README.zh-CN.md)
 
-![VS Code](https://img.shields.io/badge/VS%20Code-Claude%20Code%20extension-007ACC) ![Claude Desktop](https://img.shields.io/badge/Claude%20Desktop-supported-D97757) ![License: MIT](https://img.shields.io/badge/license-MIT-green)
-
 **Context, plan limits, agents, skills and cost in one side panel.** It answers at a glance: how full is the context, how long will my limits last, what are the agents doing, and what does this chat cost.
 
 It is a mod: a plugin that draws in Claude Code's own interface.
 
-| Where | |
+| Where | Status |
 | --- | --- |
 | **VS Code**, through the Claude Code extension | ✅ works |
 | **Claude Desktop**, in Claude Code sessions | ✅ works |

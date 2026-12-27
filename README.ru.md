@@ -2,13 +2,11 @@
 
 [English](README.md) · **Русский** · [简体中文](README.zh-CN.md)
 
-![VS Code](https://img.shields.io/badge/VS%20Code-Claude%20Code%20extension-007ACC) ![Claude Desktop](https://img.shields.io/badge/Claude%20Desktop-supported-D97757) ![License: MIT](https://img.shields.io/badge/license-MIT-green)
-
 **Контекст, лимиты, агенты, скилы и стоимость в одной боковой панели.** Сразу видно, насколько заполнен контекст, на сколько хватит лимитов, чем заняты агенты и сколько стоит чат.
 
 Это мод, то есть плагин, который рисует в интерфейсе самого Claude Code.
 
-| Где | |
+| Где | Статус |
 | --- | --- |
 | **VS Code**, через расширение Claude Code | ✅ работает |
 | **Claude Desktop**, в сессиях Claude Code | ✅ работает |
